@@ -1,4 +1,4 @@
-## Main Category:
+## 1. Main Category:
 | Code | Description |
 | -- | -- |
 | A | Identifications and indicators |
@@ -21,7 +21,7 @@
 | X | No classification given |
 
 
-## Secondary Category:
+## 2. Secondary Category:
 ### Category  A
 | Code | Description |
 | -- | -- |
